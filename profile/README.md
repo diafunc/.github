@@ -1,23 +1,25 @@
 # Diafunc
 
-Diafunc is a data science platform. You upload a table and choose what to predict. An automated analysis finds a
-readable model, a formula you can read and check, tests it on rows it set aside, and writes the full report around it.
-The platform runs at [diafunc.com](https://diafunc.com).
+Symbolic AI that turns a table into a readable model: a formula you can inspect,
+tested on rows it never saw, with a full report. Runs as a hosted platform at
+[diafunc.com](https://diafunc.com).
 
-This organization holds the open-source parts of Diafunc: the public API specification, the format of the portable
-model document, and the client libraries and command line that work with the platform. They are published under the
-Apache License 2.0, each repository when it is released.
+## Open source
 
-## Working with Diafunc from code
+This organization hosts the open-source parts of Diafunc, under the Apache
+License 2.0. They are published one by one as they are released:
 
-- [REST API](https://diafunc.com/documentation/apis): every operation of the platform over HTTP, described by one
-  OpenAPI specification at `https://diafunc.com/api/v1/openapi.yaml`.
-- [Command line](https://diafunc.com/documentation/cli): `npm install -g @diafunc/cli`.
-- [MCP server](https://diafunc.com/documentation/apis/mcp): an assistant that speaks the Model Context Protocol can
-  create, run and read analyses.
-- [Developers](https://diafunc.com/developers): an overview of all of these, with a first run from start to finish.
+- the OpenAPI specification of the public API and the portable model-document format
+- client libraries for Python, JavaScript/TypeScript, Java and R
+- the `diafunc` command line
+
+## Get started
+
+- [REST API](https://diafunc.com/documentation/apis): one OpenAPI specification at `https://diafunc.com/api/v1/openapi.yaml`
+- [Command line](https://diafunc.com/documentation/cli): `npm install -g @diafunc/cli`
+- [MCP server](https://diafunc.com/documentation/apis/mcp): connect an assistant
+- [Developers](https://diafunc.com/developers): an overview with a first run from start to finish
 
 ## Contact
 
-- Questions about the platform: [diafunc.com/contact](https://diafunc.com/contact)
-- Security reports: security@diafunc.com (see [SECURITY.md](https://github.com/diafunc/.github/blob/main/SECURITY.md))
+Questions: [diafunc.com/contact](https://diafunc.com/contact) · Security: security@diafunc.com ([SECURITY.md](https://github.com/diafunc/.github/blob/main/SECURITY.md))
