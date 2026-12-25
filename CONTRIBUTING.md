@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping. This guide applies to every repository of the Diafunc organisation that has no guide of its
+Thank you for helping. This guide applies to every repository of the Diafunc organization that has no guide of its
 own.
 
 ## Issues
@@ -18,5 +18,5 @@ an issue. Security problems go to security@diafunc.com (see [SECURITY.md](SECURI
 3. Run the checks the repository's README lists before you push.
 4. Describe what the change does and why.
 
-By opening a pull request you agree that your contribution is licensed under the Apache License 2.0, the licence of
+By opening a pull request you agree that your contribution is licensed under the Apache License 2.0, the license of
 the repository.

@@ -1,6 +1,6 @@
 # Security
 
-This policy covers every repository of the Diafunc organisation that has no security policy of its own, and the
+This policy covers every repository of the Diafunc organization that has no security policy of its own, and the
 platform at diafunc.com.
 
 ## Reporting a vulnerability

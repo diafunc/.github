@@ -4,7 +4,7 @@ Diafunc is a data science platform. You upload a table and choose what to predic
 readable model, a formula you can read and check, tests it on rows it set aside, and writes the full report around it.
 The platform runs at [diafunc.com](https://diafunc.com).
 
-This organisation holds the open-source parts of Diafunc: the public API specification, the format of the portable
+This organization holds the open-source parts of Diafunc: the public API specification, the format of the portable
 model document, and the client libraries and command line that work with the platform. They are published under the
 Apache License 2.0, each repository when it is released.
 
